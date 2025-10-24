@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Finder 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="age-box">
+        <h1>Age Finder 🎂</h1>
+        <p class="subtitle">Enter your date of birth to see your exact age:</p>
+        
+        <div class="input-wrapper">
+            <div class="input-group">
+                <label for="birthDay">Day</label>
+                <input type="number" id="birthDay" placeholder="DD" min="1" max="31">
+            </div>
+            <div class="input-group">
+                <label for="birthMonth">Month</label>
+                <input type="number" id="birthMonth" placeholder="MM" min="1" max="12">
+            </div>
+            <div class="input-group">
+                <label for="birthYear">Year</label>
+                <input type="number" id="birthYear" placeholder="YYYY">
+            </div>
+        </div>
+
+        <button id="ageBtn">Calculate Age</button>
+
+        <div id="output" class="result">
+            Your age will appear here.
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
